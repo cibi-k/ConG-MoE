@@ -35,7 +35,7 @@ This repository accompanies our paper. We compare **five architectures** on **20
 
 - Mixed-feelings recall: **20.55% → 74.49%**
 - Unknown-state recall: **21.66% → 80.51%**
-- Mixed→Positive collapse: **75.00% → 14.04%**
+- Mixed→Positive collapse: **75.00% → 14.0%**
 - Inference: **0.33 ms per comment** on one CPU core, over **6× faster** than CNN + BiLSTM
 - Training: **15.5 s** on CPU, no GPU
 
